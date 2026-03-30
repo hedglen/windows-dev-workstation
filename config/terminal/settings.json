@@ -1,0 +1,76 @@
+{
+  "$help": "https://aka.ms/terminal-documentation",
+  "$schema": "https://aka.ms/terminal-profiles-schema",
+  "copyFormatting": "none",
+  "copyOnSelect": false,
+  "defaultProfile": "{574e775e-4f2a-5b96-ac1e-a2962a402336}",
+  "initialCols": 120,
+  "initialRows": 30,
+  "tabWidthMode": "titleLength",
+  "actions": [
+    { "id": "Terminal.CopyToClipboard", "keys": "ctrl+c" },
+    { "id": "Terminal.PasteFromClipboard", "keys": "ctrl+v" },
+    { "id": "Terminal.DuplicatePaneAuto", "keys": "alt+shift+d" },
+    { "id": "Terminal.NewTab", "keys": "ctrl+t" },
+    { "id": "Terminal.CloseTab", "keys": "ctrl+w" },
+    { "id": "Terminal.NextTab", "keys": "ctrl+tab" },
+    { "id": "Terminal.PrevTab", "keys": "ctrl+shift+tab" },
+    { "id": "Terminal.SplitRight", "keys": "alt+shift+right" },
+    { "id": "Terminal.SplitDown", "keys": "alt+shift+down" }
+  ],
+  "profiles": {
+    "defaults": {
+      "fontFace": "CaskaydiaCove Nerd Font",
+      "fontSize": 12,
+      "antialiasingMode": "cleartype",
+      "colorScheme": "Neon Dark",
+      "cursorShape": "bar",
+      "cursorBlinking": "blink",
+      "padding": "8",
+      "scrollbarState": "hidden",
+      "useAcrylic": false,
+      "opacity": 100
+    },
+    "list": [
+      {
+        "guid": "{574e775e-4f2a-5b96-ac1e-a2962a402336}",
+        "name": "PowerShell",
+        "source": "Windows.Terminal.PowershellCore",
+        "hidden": false
+      },
+      {
+        "commandline": "%SystemRoot%\\System32\\WindowsPowerShell\\v1.0\\powershell.exe",
+        "guid": "{61c54bbd-c2c6-5271-96e7-009a87ff44bf}",
+        "name": "Windows PowerShell",
+        "hidden": false
+      }
+    ]
+  },
+  "schemes": [
+    {
+      "name": "Neon Dark",
+      "background": "#0E0E0E",
+      "foreground": "#E4E4E4",
+      "black": "#252525",
+      "red": "#FF6B8A",
+      "green": "#00E8B5",
+      "yellow": "#FFD447",
+      "blue": "#64B5FF",
+      "purple": "#E954FF",
+      "cyan": "#00E8FF",
+      "white": "#C8C8D0",
+      "brightBlack": "#4A4A55",
+      "brightRed": "#FF99AA",
+      "brightGreen": "#5CFFB8",
+      "brightYellow": "#FFE566",
+      "brightBlue": "#A8D4FF",
+      "brightPurple": "#F4A4FF",
+      "brightCyan": "#66F9FF",
+      "brightWhite": "#FFFFFF",
+      "cursorColor": "#FF66EE",
+      "selectionBackground": "#3D2560"
+    }
+  ],
+  "newTabMenu": [{ "type": "remainingProfiles" }],
+  "themes": []
+}
